@@ -1,0 +1,14 @@
+[
+  {
+    "id": "e1af207c-1200-42d8-9532-a4da035ea148",
+    "title": "Test Task via API",
+    "description": "Verify Express server works",
+    "dueDate": "2026-07-01",
+    "priority": "high",
+    "category": "work",
+    "completed": true,
+    "subtasks": [],
+    "createdAt": "2026-06-29T12:09:01.699Z",
+    "updatedAt": "2026-06-29T12:09:18.448Z"
+  }
+]

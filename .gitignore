@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Production build artifacts
+frontend/dist/
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Gemini/Antigravity generated logs and files
+.gemini/
+.agents/
+walkthrough.md
+implementation_plan.md
+task.md
